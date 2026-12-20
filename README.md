@@ -1,5 +1,8 @@
 # Offline Survival Chatbot
 
+![Offline Survival Chatbot · Project House](assets/project-house-hero.webp)
+
+
 ![Offline Survival Chatbot hero](.github/social-preview-v3.jpg)
 
 
