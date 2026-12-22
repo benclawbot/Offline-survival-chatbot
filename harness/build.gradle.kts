@@ -12,7 +12,7 @@ dependencies {
     // The exact same pure logic the app runs on-device — no source-dir hacks.
     implementation(project(":core"))
     implementation(libs.litertlm.jvm)
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
     implementation(libs.jsoup)
     implementation("org.json:json:20240303")
     implementation("javax.inject:javax.inject:1")

@@ -11,7 +11,7 @@ kotlin {
 }
 
 dependencies {
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
     implementation("javax.inject:javax.inject:1")
     implementation(libs.jsoup)
     // org.json is provided by the Android platform at runtime in :app (and as a real dep in the
@@ -20,6 +20,6 @@ dependencies {
     compileOnly("org.json:json:20240303")
 
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0")
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
     testImplementation("org.json:json:20240303")
 }
