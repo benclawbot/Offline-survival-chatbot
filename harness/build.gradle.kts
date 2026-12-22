@@ -14,7 +14,7 @@ dependencies {
     implementation(libs.litertlm.jvm)
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0")
     implementation(libs.jsoup)
-    implementation("org.json:json:20240303")
+    implementation("org.json:json:20261213")
     implementation("javax.inject:javax.inject:1")
 }
 
