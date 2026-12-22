@@ -17,9 +17,9 @@ dependencies {
     // org.json is provided by the Android platform at runtime in :app (and as a real dep in the
     // harness/tests) — compileOnly here so its classes aren't dexed into the APK (would duplicate
     // the platform's android.org.json).
-    compileOnly("org.json:json:20240303")
+    compileOnly("org.json:json:20261213")
 
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0")
-    testImplementation("org.json:json:20240303")
+    testImplementation("org.json:json:20261213")
 }
